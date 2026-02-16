@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Delegator"
+  short_description: "Delegate bounded subtasks to Claude CLI"
+  default_prompt: "Use $claude-delegator to split this task and delegate one subtask to Claude CLI, then integrate the result safely."
